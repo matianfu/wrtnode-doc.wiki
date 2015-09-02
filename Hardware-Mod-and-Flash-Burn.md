@@ -39,6 +39,12 @@ First, Dream Pro 3 does NOT provide enough power to flash the chip on board. If 
 
 Second, if the wrtnode is powered through USB when flashing, wrtnode will boot up and start running. The Dream Pro 3 won't work. Also, both wrtnode and DP3 are in danger of damage, since some SPI output signals are connected directly.
 
+The solution to the second problem is holding MT7620N RESET signal low to prevent the chip from running. That is why we populate or short R33. 
+
+Keep in mind:
+
+#Keep JP1 pin 10 and 11 short before connecting DP3 to flash chip. Disconnect DP3 before unshort JP1 pin 10 and 11 when you want to run the newly flashed firmware.#
+
 
 
 
