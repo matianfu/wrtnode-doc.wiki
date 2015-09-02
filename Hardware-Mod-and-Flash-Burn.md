@@ -43,7 +43,9 @@ The solution to the second problem is holding MT7620N RESET signal low to preven
 
 Keep in mind:
 
-#Keep JP1 pin 10 and 11 short before connecting DP3 to flash chip. Disconnect DP3 before unshort JP1 pin 10 and 11 when you want to run the newly flashed firmware.#
+**Keep JP1 pin 10 and 11 short before connecting DP3 to flash chip. **
+
+**Disconnect DP3 before unshort JP1 pin 10 and 11 when you want to run the newly flashed firmware.**
 
 
 
