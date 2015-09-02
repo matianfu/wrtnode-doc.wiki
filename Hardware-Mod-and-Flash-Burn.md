@@ -1,0 +1,35 @@
+# UART0 Console
+
+Solder Pin Header on JP6
+
+# Reset
+
+Populate R33 with jumer resistor or short it with tin ball directly.
+
+Solder Pin Header on JP1. 2x2 is enough, on pin 9, 10, 11, 12. Pin 11 is MT7620N reset and Pin 10 is Ground. Using Dupont cable short Pin 10 and 11 for holding reset signal low, preventing MT7620N from booting.
+
+# Flash Programming
+
+If you have no need to modify Firmware through external tool or chip, you don't need these tools and procedures. Stay happy with OpenWRT system upgrade framework. It's safe and much easier.
+
+DreamPro 3 (Flash Programming Tool)
+
+https://item.taobao.com/item.htm?id=35786849222
+
+Fixure (for clamping flash chip soldered on board)
+
+https://item.taobao.com/item.htm?id=19345119855
+
+DreamPro 3 Software Download
+
+Official web page:
+http://www.dream-e.com/Pshow.asp?Pid=43
+
+Software download link for DreamPro 3 is listed at the page bottom.
+
+http://pan.baidu.com/s/1hqzVJjI
+
+The software requires windows operating system. I use a 32-bit Windows 7 Virtualbox guest on Ubuntu host, it works flawlessly.
+
+
+
