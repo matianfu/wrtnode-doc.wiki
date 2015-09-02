@@ -31,5 +31,15 @@ http://pan.baidu.com/s/1hqzVJjI
 
 The software requires windows operating system. I use a 32-bit Windows 7 Virtualbox guest on Ubuntu host, it works flawlessly.
 
+# Flashing setup
+
+There are two problems for flashing. 
+
+First, Dream Pro 3 does NOT provide enough power to flash the chip on board. If you connect Dreaming Pro 3 to flash chip, leaving WRTNode unpowered. You can read the chip successfully, but erasing, flashing, and verification will fail.
+
+Second, if the wrtnode is powered through USB when flashing, wrtnode will boot up and start running. The Dream Pro 3 won't work. Also, both wrtnode and DP3 are in danger of damage, since some SPI output signals are connected directly.
+
+
+
 
 
