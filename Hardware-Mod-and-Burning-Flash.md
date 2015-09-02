@@ -58,7 +58,7 @@ The full steps are described as below:
 
 Then, in DP3 software
 
-1. Detect the chip (F5, 芯片检测)， you should get the following information:
+* Detect the chip (F5, 芯片检测)， you should get the following information:
 
 Type: 25 SPI Flash
 Manufacturer: MXIC (KH)
@@ -66,26 +66,26 @@ Device: MX25L12805D
 
 The real chip on wrtnode is MX25L12835F. You can select the right part number in the drop-down list located in the upper-left corner in the software window. But there is no difference whether you do it or not. They are fully compatible for DP3.
 
-2. Read the chip (F7, 读出芯片）
+* Read the chip (F7, 读出芯片）
 
 You can save a copy of firmware after read it out the chip. The command is listed in file menu （文件）.
 
-3. Erase the chip (F4, 擦除芯片)
+* Erase the chip (F4, 擦除芯片)
 
 It takes around 50 seconds.
 
-4. Load the firmware file.
+* Load firmware file
 
 Click the 浏览 buton located at the bottom-right corner in the interface. Select the proper firmware file.
 
-5. Flash the chip (F6, 手动烧录)
+* Flash the chip (F6, 手动烧录)
 
 It takes around 1 minute and 10 seconds.
 
-6. Verification (F8, 数据校验)
+* Verification (F8, 数据校验)
 
 DP3 software will read back all data and compare them with the firmware file. The dialog will tell you if it's successful.
 
-Remove the clamp on chip. Disconnect the Dupont cable that shorts JP1 pin 10 and 11.
+* Remove the clamp on chip. Disconnect the Dupont cable that shorts JP1 pin 10 and 11.
 
 If the USB-Serial has been connected, you should see the output in minicom window on your host pc, indicating the wrtnode is booting up from the new firmware.
