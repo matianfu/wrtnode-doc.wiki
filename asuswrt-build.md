@@ -1,24 +1,22 @@
-# Asuswrt
+# asuswrt
 
-asus rt-14u is said to be compatible with wrtnode.
+Asus rt-14u is said to be compatible with wrtnode.
 
-the download page is: 
+The download page is: 
 
 https://www.asus.com/Networking/RTN14U/HelpDesk_Download/
 
-choose OS to be others
+Choose `OS` to be `others`
 
-download `GPL of ASUS RT-N14U for firmware 3.0.0.4.376.3754`
+Download `GPL of ASUS RT-N14U for firmware 3.0.0.4.376.3754`, this is probably the oldest version listed in download page.
 
-but you probably can NOT download this file without error. 
-
-You can find somebody put a copy of this file on baidu cloud disk. Try it.
+You probably can NOT download this file without error. But you can find a copy of this file on baidu cloud disk, uploaded by somebody. Try it.
 
 # make
 
-setup up environment according to README.TXT in the package.
+Setup up environment according to README.TXT in the package.
 
-one autoconf configure file may need update otherwise you get an error message like:
+One autoconf configure file need to update if you are working on the latest ubuntu desktop. Otherwise you get an error message like:
 
 ```
 make[4]: Entering directory '/home/ma/wrtnode/asuswrt2/asuswrt/release/src/router/ndisc6'
@@ -47,7 +45,7 @@ Makefile:288: recipe for target 'configure' failed
 make[4]: *** [configure] Error 1
 ```
 
-Solution: update configure file
+**update autoconf configure**
 
 ```
 $ cd /path/to/asuswrt/release/src/router/ndisc6
@@ -62,3 +60,18 @@ then `cd` into `src-ra-mt7620`
 $ export PATH=$PATH:/opt/brcm/hndtools-mipsel-linux/bin:/opt/brcm/hndtools-mipsel-uclibc/bin:/opt/asuswrt/tools/brcm/hndtools-arm-linux/bin
 $ make rt-n14u
 ```
+
+This will build the firmware for asus rt-n14u router, but u-boot is NOT included in this make.
+
+# build u-boot
+
+```
+cd /path/to/asuswrt/release/src-ra-mt7620/uboot_mt7620
+cp config_14u .config
+
+# if the toolchain path have NOT been exported previously
+export PATH=$PATH:/opt/brcm/hndtools-mipsel-linux/bin:/opt/brcm/hndtools-mipsel-uclibc/bin:/opt/asuswrt/tools/brcm/hndtools-arm-linux/bin
+
+make
+```
+
